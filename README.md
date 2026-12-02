@@ -13,8 +13,8 @@
 스킬 폴더를 프로젝트의 `.claude/skills/` 아래에 두면 됩니다.
 
 ```bash
-git clone https://github.com/<계정>/Skills.git
-cp -R Skills/skills/eda-data-structure .claude/skills/
+git clone https://github.com/<계정>/skills.git
+cp -R skills/skills/eda-data-structure .claude/skills/
 ```
 
 또는 zip으로 받은 뒤 `스킬명/` 폴더 전체를 `.claude/skills/` 아래에 풀면 됩니다. 모든 프로젝트에서 쓰려면 `~/.claude/skills/`에 둡니다.
